@@ -1,0 +1,172 @@
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  font-family: "Roboto", sans-serif;
+  background: linear-gradient(135deg, #f9f6f1, #d4c4ad);
+  color: #4a2c20;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "header"
+    "main"
+    "footer";
+}
+
+header {
+  grid-area: header;
+  color: #f5f0ec;
+  background: linear-gradient(90deg, #4a2c20, #8d6748);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+}
+
+.menu ul {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+.menu li {
+  padding: 8px 12px;
+  border-radius: 5px;
+}
+
+.menu li:hover {
+  box-shadow: 0px 1px 10px #4a2c20;
+  background: linear-gradient(90deg, #4a2c20, #8d6748);
+}
+
+.menu a {
+  text-decoration: none;
+  color: #f5f0ec;
+}
+
+.menu a:hover {
+  color: #d3b8ae;
+  cursor: pointer;
+}
+
+main {
+  grid-area: main;
+  background: linear-gradient(135deg, #f9f6f1, #d4c4ad);
+  padding: 30px 50px;
+  display: flex;
+  justify-content: center;
+}
+
+#container {
+  width: 100%;
+  max-width: 900px;
+}
+
+.contacts {
+  text-align: center;
+}
+
+.contacts h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 40px;
+  color: #4a2c20;
+  margin-bottom: 20px;
+}
+
+.contacts p {
+  font-size: 1.1rem;
+  color: #6a5c47;
+}
+
+.both {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  margin-top: 40px;
+  padding: 0px 40px;
+}
+
+.form-info form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+form input,
+form textarea {
+  padding: 16px;
+  font-size: 16px;
+  border: 1.5px solid #7c5e3d;
+  border-radius: 10px;
+  background: #fefefe;
+  outline: none;
+}
+
+form textarea {
+  height: 100px;
+}
+
+.btn {
+  padding: 16px;
+  font-size: 18px;
+  border: none;
+  background: linear-gradient(90deg, #8d6748, #4a2c20);
+  color: #f5f0ec;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background: linear-gradient(90deg, #4a2c20, #8d6748);
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(74, 44, 32, 0.8);
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+}
+
+.info h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.8rem;
+  color: #7c5e3d;
+  margin-top: 0;
+}
+
+.info p {
+  color: #4a2c20;
+}
+
+.info i {
+  margin-right: 12px;
+  color: #8d6748;
+  font-size: 1.1rem;
+}
+
+.social {
+  display: flex;
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.social i {
+  font-size: 25px;
+}
+
+.social i:hover {
+  color: #4a2c20;
+  font-size: 30px;
+}
+
+footer {
+  grid-area: footer;
+  height: 60px;
+  color: #f5f0ec;
+  background: linear-gradient(90deg, #4a2c20, #8d6748);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
